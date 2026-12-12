@@ -1,28 +1,28 @@
 class Ambit < Formula
   desc "Enterprise control proxy for AI agents: install, check and validate Ambit"
   homepage "https://ambitproject.dev"
-  version "0.7.1"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/craftsman-apps/ambit/releases/download/v0.7.1/ambit_darwin_arm64.tar.gz"
-      sha256 "cc9eae578801893f0870f3dc6944ac633e9bba7c32e62dbf58f7fce41a5394e5"
+      url "https://github.com/craftsman-apps/ambit/releases/download/v0.8.0/ambit_darwin_arm64.tar.gz"
+      sha256 "179bacb83844a417ec10e70c7ed6fa169ec10dc70b4513def13ef9b5d02f8673"
     end
     on_intel do
-      url "https://github.com/craftsman-apps/ambit/releases/download/v0.7.1/ambit_darwin_amd64.tar.gz"
-      sha256 "6a1c431c1f5da4c2f659f579f2112e0def35f49427b32ddf4d458ce49b5ca6c4"
+      url "https://github.com/craftsman-apps/ambit/releases/download/v0.8.0/ambit_darwin_amd64.tar.gz"
+      sha256 "8537b3949b80ad536b99cbb6b18d091094a6386755473ab75ce3bf4199d4eb4a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/craftsman-apps/ambit/releases/download/v0.7.1/ambit_linux_arm64.tar.gz"
-      sha256 "900ff018cc1b7c4d96ce234be63efacca17022d5321601586a37e34f409871a4"
+      url "https://github.com/craftsman-apps/ambit/releases/download/v0.8.0/ambit_linux_arm64.tar.gz"
+      sha256 "b8344282b82a6e33de095a2c8dd1e3e727eb569e6ecf5a109a2767b0d627266b"
     end
     on_intel do
-      url "https://github.com/craftsman-apps/ambit/releases/download/v0.7.1/ambit_linux_amd64.tar.gz"
-      sha256 "2b9826316205752694871f8d121c141bf41929832f660bb67b3e43ec05686858"
+      url "https://github.com/craftsman-apps/ambit/releases/download/v0.8.0/ambit_linux_amd64.tar.gz"
+      sha256 "818ce89404675fd9d8054b1d75a7075b2a5d1b67387082ad4eb84bf4c5b92fbc"
     end
   end
 
